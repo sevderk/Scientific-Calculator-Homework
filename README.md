@@ -72,6 +72,14 @@
 
 ---
 
+## Screenshots
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/ad7b0329-3048-4987-ae7e-87704bbfc037" width="500" />
+<img src="https://github.com/user-attachments/assets/cccd2a06-4c69-4cdb-87a1-80fa1856e098" width="500" />
+</p>
+---
+
 ## 🏗️ Architecture
 
 ```
